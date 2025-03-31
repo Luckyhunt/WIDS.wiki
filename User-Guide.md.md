@@ -12,15 +12,13 @@
    ```
 
 ## 🖥️ Interface Overview
-![Main Interface](https://raw.githubusercontent.com/your-username/WIDS/main/screenshots/interface.png)
+![Main Interface](https://github.com/Luckyhunt/WIDS/blob/198b9628015b062dca0b499da6f0c1c99ece2076/screenshots/interface%201.png)
 
 | Component       | Function                          |
 |-----------------|-----------------------------------|
 | Scan Button     | Starts network device discovery   |
 | Device List     | Shows all connected devices       |
 | Block Button    | Blocks selected MAC address       |
-
-![Interface 1](https://github.com/Luckyhunt/WIDS/blob/198b9628015b062dca0b499da6f0c1c99ece2076/screenshots/interface%201.png)
 
 ## 🔍 Scanning Modes
 - **Quick Scan**: Fast device discovery (5 sec)
