@@ -20,6 +20,8 @@
 | Device List     | Shows all connected devices       |
 | Block Button    | Blocks selected MAC address       |
 
+![Interface 1](https://raw.githubusercontent.com/luckyhunt/WIDS/screenshots/interface 1.png)
+
 ## 🔍 Scanning Modes
 - **Quick Scan**: Fast device discovery (5 sec)
 - **Deep Scan**: Full port analysis (2-5 min)
